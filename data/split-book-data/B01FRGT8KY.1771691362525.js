@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "<p>Going back home was not exactly what Tim and the C&amp;C gang expected. Trouble continues to follow them back to Gulf Coast Mississippi. Trouble...and a gnome...and an undead midget. </p>"; 

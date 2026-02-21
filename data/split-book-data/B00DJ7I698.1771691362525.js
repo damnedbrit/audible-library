@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "<p>L. E. Modesitt, Jr.'s latest novel in the Saga of Recluce series tells the story of Creslin, son of a powerful military matriarch, who chooses exile rather than an arranged marriage. Creslin sets out on a search for his true identity as a man, developing his magical talents through constant conflict with the enigmatic white wizards of Candar.</p>"; 

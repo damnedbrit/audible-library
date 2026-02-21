@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "<p>A dead hitchhiker, empty canisters found at the bottom of several trucks, and the murder of a harmless mechanic are the bizarre events that lead ex-jockey Freddie Croft to suspect that his transport company, Driving Force, is involved in drug smuggling, or something far worse.</p>"; 

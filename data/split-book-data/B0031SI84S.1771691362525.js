@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "Someone onboard the USS Michaelson is selling secrets, and to uncover the traitor, legal officer Lieutenant Paul Sinclair must walk the dangerous line between duty and honor."; 

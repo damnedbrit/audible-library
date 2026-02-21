@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "<p>This is a collection of the second six short stories in the Caverns and Creatures series. It includes the following titles: </p> <p>\"Nymph-O-Maniacs\" </p> <p>\"Buzzkill\" </p> <p>\"Cooper's Christmas Carol\" </p> <p>\"Sticky White Mess\" </p> <p>\"Clerical Error\" </p> <p>\"Cornholed\" </p>"; 

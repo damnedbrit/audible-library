@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "<p>Finding themselves permanently stuck in this strange new world, the gang tries to make the best of it by finding the nearest tavern and getting shitfaced. The plan goes just fine until they lose Katherine and Chaz. They soon discover that they aren't the first players Mordred has sent to this world. </p>"; 

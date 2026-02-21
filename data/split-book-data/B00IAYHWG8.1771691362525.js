@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "<b>The new Discworld novel, the 40th in the series, sees the Disc's first train come steaming into town.</b> <br><br>Change is afoot in Ankh-Morpork. Discworld's first steam engine has arrived, and once again Moist von Lipwig finds himself with a new and challenging job."; 

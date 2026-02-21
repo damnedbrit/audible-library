@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "<p>Despair, suicide, and obsessive hatred, mixed well with humor, love, and horses, brew up into the story of a battle between one man's nerve and another man's cunning. Robert Finn, steeplechase jockey, finds himself the focus of a malicious campaign which is also afflicting his friends. He sets out to discover its source, and remove it.</p>"; 

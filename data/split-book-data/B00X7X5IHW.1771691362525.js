@@ -1,0 +1,1 @@
+window.bookSummaryJSON = "<p>This is a collection of the first six short stories in the Caverns and Creatures series. It includes the following titles: </p> <ul> <li>\"Cave of the Kobolds\" </li> <li>\"Zombie Attack!\" </li> <li>\"Orcs, Bears, and Assholes\" </li> <li>\"Shipfaced\" </li> <li>\"Dungeon Crawl\" </li> <li>\"The Creep on the Borderlands\" </li> </ul>"; 
